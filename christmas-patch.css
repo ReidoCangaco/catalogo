@@ -121,8 +121,16 @@
 @media (max-width: 560px) {
   .christmas-light { width: 5px; height: 5px; }
   .christmas-gift { width: 44px; height: 44px; font-size: 1.2rem; }
-  .christmas-countdown { margin-top: 14px; padding-inline: 10px; }
-  .christmas-countdown-values { gap: 4px; }
+  .christmas-countdown {
+    width: min(100%, 320px);
+    margin: 12px auto 0;
+    padding: 8px 8px 9px;
+  }
+  .christmas-countdown-title { font-size: .58rem; letter-spacing: .07em; }
+  .christmas-countdown-values { gap: 3px; margin-top: 6px; }
+  .christmas-countdown-unit { gap: 2px; }
+  .christmas-countdown-unit strong { font-size: 1rem; }
+  .christmas-countdown-unit span { font-size: .5rem; letter-spacing: .04em; }
 }
 @media (prefers-reduced-motion: reduce) {
   .christmas-light, .christmas-theme .hero-section .eyebrow, .christmas-gift, .christmas-snowflake { animation: none; }
