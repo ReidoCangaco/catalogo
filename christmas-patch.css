@@ -1,0 +1,86 @@
+/* JRS PUFFS — Christmas Patch 2026
+   Isolated under .christmas-theme for easy seasonal removal. */
+
+.christmas-theme .bunting { position: relative; overflow: visible; }
+.christmas-lights {
+  position: absolute; inset: 0 2% auto; height: 24px;
+  pointer-events: none; z-index: 1;
+}
+.christmas-light {
+  position: absolute; top: 9px; width: 6px; height: 6px; border-radius: 50%;
+  background: var(--christmas-light-color, var(--brand));
+  box-shadow: 0 0 5px 1px var(--christmas-light-color, var(--brand));
+  opacity: .78; animation: christmas-light-glow 5.5s ease-in-out infinite;
+  animation-delay: var(--christmas-light-delay, 0s);
+}
+@keyframes christmas-light-glow {
+  0%, 100% { opacity: .58; transform: scale(.9); }
+  46% { opacity: .82; transform: scale(1); }
+  52% { opacity: 1; transform: scale(1.12); }
+  60% { opacity: .7; transform: scale(.96); }
+}
+
+.christmas-theme .hero-section .eyebrow {
+  box-shadow: 0 0 22px rgba(20, 250, 241, .12), inset 0 0 0 1px rgba(255, 215, 99, .12);
+  animation: christmas-badge-in .8s var(--ease) both;
+}
+@keyframes christmas-badge-in {
+  from { opacity: 0; transform: translateY(-8px) rotate(-2deg); }
+  to { opacity: 1; transform: translateY(0) rotate(-2deg); }
+}
+
+.christmas-theme .campaign-banner {
+  border-color: rgba(255, 215, 99, .38);
+  background: linear-gradient(100deg, rgba(185, 39, 57, .16), rgba(20, 250, 241, .08));
+  box-shadow: 0 14px 36px -24px rgba(255, 215, 99, .65);
+}
+.christmas-theme .campaign-banner-icon { color: #17130a; background: #FFD763; }
+
+.christmas-gift {
+  position: fixed; right: clamp(16px, 3vw, 34px); bottom: clamp(18px, 4vw, 38px);
+  z-index: 25; display: grid; place-items: center; width: 48px; height: 48px;
+  padding: 0; border: 1px solid rgba(255, 215, 99, .45); border-radius: 50%;
+  color: #fff; background: rgba(17, 17, 22, .9);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .35), 0 0 18px rgba(255, 215, 99, .12);
+  font-size: 1.35rem; cursor: pointer;
+  transition: transform .25s var(--ease), border-color .25s ease, box-shadow .25s ease;
+}
+.christmas-gift:hover, .christmas-gift:focus-visible {
+  transform: translateY(-3px) rotate(-4deg); border-color: rgba(255, 215, 99, .85);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, .42), 0 0 22px rgba(255, 215, 99, .25);
+}
+.christmas-gift.is-open { animation: christmas-gift-open .55s var(--ease); }
+@keyframes christmas-gift-open {
+  35% { transform: scale(1.16) rotate(-8deg); }
+  70% { transform: scale(.94) rotate(5deg); }
+}
+.christmas-gift-message {
+  position: fixed; right: clamp(16px, 3vw, 34px);
+  bottom: calc(clamp(18px, 4vw, 38px) + 58px); z-index: 24;
+  width: min(290px, calc(100vw - 32px)); padding: 12px 14px;
+  border: 1px solid rgba(20, 250, 241, .24); border-radius: 14px 14px 4px 14px;
+  color: var(--text); background: rgba(17, 17, 22, .96); box-shadow: var(--shadow-pop);
+  font-size: .78rem; line-height: 1.45; opacity: 0;
+  transform: translateY(8px) scale(.96); pointer-events: none;
+  transition: opacity .25s ease, transform .25s var(--ease);
+}
+.christmas-gift-message.is-visible { opacity: 1; transform: translateY(0) scale(1); }
+
+.christmas-snow { position: absolute; inset: 0; z-index: 1; overflow: hidden; pointer-events: none; }
+.christmas-snowflake {
+  position: absolute; top: -8px; left: var(--snow-left); width: var(--snow-size); height: var(--snow-size);
+  border-radius: 50%; background: rgba(255, 255, 255, .58); opacity: var(--snow-opacity);
+  animation: christmas-snow-fall var(--snow-duration) linear infinite; animation-delay: var(--snow-delay);
+}
+@keyframes christmas-snow-fall {
+  to { transform: translate3d(var(--snow-drift), calc(100vh + 18px), 0); }
+}
+
+@media (max-width: 560px) {
+  .christmas-light { width: 5px; height: 5px; }
+  .christmas-gift { width: 44px; height: 44px; font-size: 1.2rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .christmas-light, .christmas-theme .hero-section .eyebrow, .christmas-gift, .christmas-snowflake { animation: none; }
+  .christmas-gift-message { transition: none; }
+}
