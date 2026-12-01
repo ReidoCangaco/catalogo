@@ -66,11 +66,56 @@
     document.body.append(message, gift);
   }
 
+  function setupChristmasCountdown() {
+    const countdown = document.getElementById("christmas-countdown");
+    if (!countdown || countdown.dataset.initialized === "true") return;
+    countdown.dataset.initialized = "true";
+
+    const targetTime = Date.parse("2026-12-25T00:00:00-03:00");
+    const units = {
+      days: countdown.querySelector('[data-countdown="days"]'),
+      hours: countdown.querySelector('[data-countdown="hours"]'),
+      minutes: countdown.querySelector('[data-countdown="minutes"]'),
+      seconds: countdown.querySelector('[data-countdown="seconds"]'),
+    };
+    let intervalId;
+
+    const finish = () => {
+      if (intervalId) window.clearInterval(intervalId);
+      countdown.classList.add("is-finished");
+      countdown.innerHTML = '<p class="christmas-countdown-message"><strong>🎄 Feliz Natal!</strong>A JRS Puffs deseja um Natal cheio de alegria e momentos especiais.</p>';
+    };
+
+    const update = () => {
+      const remaining = targetTime - Date.now();
+      if (remaining <= 0) {
+        finish();
+        return;
+      }
+
+      const totalSeconds = Math.floor(remaining / 1000);
+      const days = Math.floor(totalSeconds / 86400);
+      const hours = Math.floor((totalSeconds % 86400) / 3600);
+      const minutes = Math.floor((totalSeconds % 3600) / 60);
+      const seconds = totalSeconds % 60;
+      units.days.textContent = String(days).padStart(2, "0");
+      units.hours.textContent = String(hours).padStart(2, "0");
+      units.minutes.textContent = String(minutes).padStart(2, "0");
+      units.seconds.textContent = String(seconds).padStart(2, "0");
+    };
+
+    update();
+    if (!countdown.classList.contains("is-finished")) {
+      intervalId = window.setInterval(update, 1000);
+    }
+  }
+
   function initChristmasPatch() {
     if (!document.body.classList.contains("christmas-theme")) return;
     addLights();
     addSnow();
     addGift();
+    setupChristmasCountdown();
   }
 
   document.addEventListener("DOMContentLoaded", initChristmasPatch);

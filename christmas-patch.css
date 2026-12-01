@@ -29,6 +29,48 @@
   to { opacity: 1; transform: translateY(0) rotate(-2deg); }
 }
 
+.christmas-countdown {
+  width: min(100%, 390px);
+  margin: 18px 0 0;
+  padding: 12px 14px 13px;
+  border: 1px solid rgba(20, 250, 241, .2);
+  border-radius: 14px 18px 12px 18px;
+  background: rgba(17, 17, 22, .58);
+  box-shadow: 0 12px 30px -24px rgba(20, 250, 241, .7), inset 0 1px 0 rgba(255, 255, 255, .035);
+}
+.christmas-countdown-title {
+  color: var(--brand-soft);
+  font-family: var(--font-mono);
+  font-size: .65rem;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-align: center;
+}
+.christmas-countdown-values {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-top: 9px;
+}
+.christmas-countdown-unit { display: grid; gap: 3px; text-align: center; }
+.christmas-countdown-unit strong {
+  color: var(--white);
+  font-family: var(--font-mono);
+  font-size: clamp(1rem, 2.8vw, 1.35rem);
+  line-height: 1;
+  text-shadow: 0 0 12px rgba(20, 250, 241, .22);
+}
+.christmas-countdown-unit span {
+  color: var(--text-faint);
+  font-size: .56rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+}
+.christmas-countdown.is-finished { border-color: rgba(255, 215, 99, .3); }
+.christmas-countdown.is-finished .christmas-countdown-title { color: #FFD763; }
+.christmas-countdown-message { color: var(--text-muted); font-size: .82rem; line-height: 1.45; text-align: center; }
+.christmas-countdown-message strong { display: block; color: var(--white); font-family: var(--font-display); font-size: 1rem; margin-bottom: 3px; }
+
 .christmas-theme .campaign-banner {
   border-color: rgba(255, 215, 99, .38);
   background: linear-gradient(100deg, rgba(185, 39, 57, .16), rgba(20, 250, 241, .08));
@@ -79,6 +121,8 @@
 @media (max-width: 560px) {
   .christmas-light { width: 5px; height: 5px; }
   .christmas-gift { width: 44px; height: 44px; font-size: 1.2rem; }
+  .christmas-countdown { margin-top: 14px; padding-inline: 10px; }
+  .christmas-countdown-values { gap: 4px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .christmas-light, .christmas-theme .hero-section .eyebrow, .christmas-gift, .christmas-snowflake { animation: none; }
