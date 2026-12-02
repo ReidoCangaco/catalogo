@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 72" role="img" aria-label="Faixa natalina decorativa">
+  <defs>
+    <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#315f3b"/><stop offset="1" stop-color="#102a1c"/></linearGradient>
+    <radialGradient id="r"><stop stop-color="#ff806d"/><stop offset=".45" stop-color="#b52f37"/><stop offset="1" stop-color="#571b27"/></radialGradient>
+    <radialGradient id="g"><stop stop-color="#fff0a4"/><stop offset=".4" stop-color="#ffd763"/><stop offset="1" stop-color="#96601b"/></radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="1.8"/></filter>
+  </defs>
+  <path d="M-20 22 C170 47 330 10 510 30 S835 49 1010 27 S1275 9 1460 31" fill="none" stroke="#0a2116" stroke-width="15" stroke-linecap="round" opacity=".92"/>
+  <path d="M-20 19 C170 44 330 7 510 27 S835 46 1010 24 S1275 6 1460 28" fill="none" stroke="url(#b)" stroke-width="7" stroke-linecap="round"/>
+  <g fill="none" stroke="#47794b" stroke-width="2.5" stroke-linecap="round">
+    <path d="M70 25L45 12m45 16L70 7m87 13-25-15m58 13-24-16m132 25-27-16m61 14-26-17m152 25-28-16m60 15-25-17m157 23-25-16m63 14-27-17m157 25-26-17m64 16-25-18m155 25-26-17m64 15-24-17m150 23-24-17m60 15-25-17m144 23-25-16m61 14-23-16"/>
+    <path d="M50 27l-24 15m70-12L70 47m86-17-25 18m72-15-24 17m126-24-26 18m74-16-25 18m143-24-24 17m75-16-25 18m145-23-25 17m76-15-25 18m144-24-25 17m73-15-24 18m142-24-25 17m70-15-23 17m137-23-24 16m70-14-22 16"/>
+  </g>
+  <g fill="#ffd763" opacity=".9">
+    <circle cx="205" cy="22" r="2"/><circle cx="470" cy="29" r="2"/><circle cx="760" cy="39" r="2"/><circle cx="1035" cy="25" r="2"/><circle cx="1290" cy="20" r="2"/>
+  </g>
+  <g stroke="#d8ba6d" stroke-width="1.2">
+    <circle cx="340" cy="39" r="6" fill="url(#r)"/><circle cx="900" cy="43" r="6" fill="url(#g)"/><circle cx="1240" cy="38" r="5" fill="url(#r)"/>
+  </g>
+  <g fill="none" stroke="#e9eadb" stroke-width="2" stroke-linecap="round" opacity=".55" filter="url(#soft)">
+    <path d="M118 24q11-4 22 1m445 8q12-5 24 0m501-8q10-4 21 0m244-7q11-4 21 0"/>
+  </g>
+</svg>

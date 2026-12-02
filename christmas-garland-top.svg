@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 82" role="img" aria-label="Guirlanda natalina decorativa">
+  <defs>
+    <linearGradient id="branch" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f6b43"/>
+      <stop offset="1" stop-color="#102d20"/>
+    </linearGradient>
+    <linearGradient id="pine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#467c4e"/>
+      <stop offset="1" stop-color="#173b27"/>
+    </linearGradient>
+    <radialGradient id="gold" cx="50%" cy="42%">
+      <stop offset="0" stop-color="#fff1a8"/>
+      <stop offset=".35" stop-color="#ffd763"/>
+      <stop offset="1" stop-color="#aa6d1d"/>
+    </radialGradient>
+    <radialGradient id="red" cx="35%" cy="28%">
+      <stop offset="0" stop-color="#ff8b76"/>
+      <stop offset=".35" stop-color="#c83c3c"/>
+      <stop offset="1" stop-color="#671d28"/>
+    </radialGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <path d="M-20 31 C180 9 315 49 505 27 S825 10 1015 32 S1265 48 1460 25" fill="none" stroke="#0b2117" stroke-width="17" stroke-linecap="round" opacity=".9"/>
+  <path d="M-20 28 C180 6 315 46 505 24 S825 7 1015 29 S1265 45 1460 22" fill="none" stroke="url(#branch)" stroke-width="8" stroke-linecap="round"/>
+  <g fill="none" stroke="url(#pine)" stroke-width="2.8" stroke-linecap="round" opacity=".96">
+    <path d="M40 28l-18-13m27 12L34 7m42 15L59 5m49 12L94 3m56 15-22-15m67 16-20-16m78 14-22-14m81 13-20-16m81 17-22-17m91 12-18-15m89 14-22-15m93 16-21-17m98 17-20-15m95 14-19-16m92 18-20-16m91 17-20-15m91 14-19-17m92 18-20-15m91 15-19-16m93 15-21-15m96 13-20-16m96 17-20-15m91 12-18-14"/>
+    <path d="M20 35l-19 15m52-13L34 54m68-20L82 52m76-17-21 17m87-18-22 18m93-17-21 18m99-18-22 18m104-19-20 17m103-16-22 18m104-19-20 17m104-18-21 18m104-18-20 17m103-18-20 18m104-19-21 18m102-18-20 17m99-18-21 17m103-18-20 17m100-18-19 16m98-19-20 16m99-18-20 15"/>
+  </g>
+  <g fill="none" stroke="#8bb27a" stroke-width="1.4" stroke-linecap="round" opacity=".52">
+    <path d="M0 22l32-7m75 5 31-10m72 14 34-9m78 7 32-11m82 16 31-10m80 7 33-10m79 13 35-9m79 5 33-10m80 14 34-9m78 6 36-10m78 12 32-8m77 6 33-9m79 10 31-8"/>
+  </g>
+  <g filter="url(#glow)" fill="#ffd763">
+    <circle cx="156" cy="19" r="2.5"/><circle cx="386" cy="31" r="2.2"/><circle cx="612" cy="17" r="2.4"/><circle cx="842" cy="23" r="2.2"/><circle cx="1082" cy="21" r="2.5"/><circle cx="1298" cy="30" r="2.2"/>
+  </g>
+  <g stroke="#e7c36b" stroke-width="1.3">
+    <path d="M278 31v12m0 0"/><path d="M720 22v15"/><path d="M1182 27v14"/>
+  </g>
+  <g stroke="#d9c27d" stroke-width="1.2">
+    <circle cx="278" cy="48" r="7" fill="url(#red)"/><circle cx="720" cy="41" r="6" fill="url(#gold)"/><circle cx="1182" cy="47" r="7" fill="url(#red)"/>
+  </g>
+  <g fill="none" stroke="#f3f5e9" stroke-width="2.4" stroke-linecap="round" opacity=".72">
+    <path d="M94 22q10-5 20 0m356 6q12-5 24 0m404-7q11-5 22 0m378 4q10-5 22 0"/>
+  </g>
+</svg>

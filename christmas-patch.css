@@ -1,17 +1,18 @@
 /* JRS PUFFS — Christmas Patch 2026
    Isolated under .christmas-theme for easy seasonal removal. */
 
-.christmas-theme .bunting { position: relative; overflow: visible; opacity: .43; }
-.christmas-theme .site-header + .bunting::before {
-  content: "";
-  position: absolute;
-  inset: 0 9%;
-  pointer-events: none;
-  background:
-    radial-gradient(circle at 25% 58%, rgba(255, 215, 99, .45) 0 1.5px, transparent 3px),
-    radial-gradient(circle at 52% 35%, rgba(255, 215, 99, .28) 0 1px, transparent 2.5px),
-    radial-gradient(circle at 78% 58%, rgba(255, 215, 99, .35) 0 1.5px, transparent 3px);
-  opacity: .7;
+.christmas-theme .bunting { position: relative; overflow: visible; opacity: 1; animation: none; }
+.christmas-theme .site-header + .bunting {
+  height: 64px;
+  background-image: url("christmas-garland-top.svg");
+  background-size: 100% 100%;
+  background-position: center;
+}
+.christmas-theme .hero-section + .bunting {
+  height: 58px;
+  background-image: url("christmas-garland-bottom.svg");
+  background-size: 100% 100%;
+  background-position: center;
 }
 
 .christmas-theme .hero-section .eyebrow {
@@ -150,6 +151,8 @@
 }
 
 @media (max-width: 560px) {
+  .christmas-theme .site-header + .bunting { height: 42px; }
+  .christmas-theme .hero-section + .bunting { height: 38px; }
   .christmas-gift { width: 44px; height: 44px; font-size: 1.2rem; }
   .christmas-countdown {
     width: min(100%, 320px);
