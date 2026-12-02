@@ -1,27 +1,22 @@
 /* JRS PUFFS — Christmas Patch 2026
    Isolated under .christmas-theme for easy seasonal removal. */
 
-.christmas-theme .bunting { position: relative; overflow: visible; }
-.christmas-lights {
-  position: absolute; inset: 0 2% auto; height: 24px;
-  pointer-events: none; z-index: 1;
-}
-.christmas-light {
-  position: absolute; top: 9px; width: 6px; height: 6px; border-radius: 50%;
-  background: var(--christmas-light-color, var(--brand));
-  box-shadow: 0 0 5px 1px var(--christmas-light-color, var(--brand));
-  opacity: .78; animation: christmas-light-glow 5.5s ease-in-out infinite;
-  animation-delay: var(--christmas-light-delay, 0s);
-}
-@keyframes christmas-light-glow {
-  0%, 100% { opacity: .58; transform: scale(.9); }
-  46% { opacity: .82; transform: scale(1); }
-  52% { opacity: 1; transform: scale(1.12); }
-  60% { opacity: .7; transform: scale(.96); }
+.christmas-theme .bunting { position: relative; overflow: visible; opacity: .43; }
+.christmas-theme .site-header + .bunting::before {
+  content: "";
+  position: absolute;
+  inset: 0 9%;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 25% 58%, rgba(255, 215, 99, .45) 0 1.5px, transparent 3px),
+    radial-gradient(circle at 52% 35%, rgba(255, 215, 99, .28) 0 1px, transparent 2.5px),
+    radial-gradient(circle at 78% 58%, rgba(255, 215, 99, .35) 0 1.5px, transparent 3px);
+  opacity: .7;
 }
 
 .christmas-theme .hero-section .eyebrow {
-  box-shadow: 0 0 22px rgba(20, 250, 241, .12), inset 0 0 0 1px rgba(255, 215, 99, .12);
+  border-color: rgba(20, 250, 241, .34);
+  box-shadow: 0 0 14px rgba(20, 250, 241, .08), inset 0 0 0 1px rgba(255, 215, 99, .18);
   animation: christmas-badge-in .8s var(--ease) both;
 }
 @keyframes christmas-badge-in {
@@ -33,10 +28,10 @@
   width: min(100%, 390px);
   margin: 18px 0 0;
   padding: 12px 14px 13px;
-  border: 1px solid rgba(20, 250, 241, .2);
+  border: 1px solid rgba(255, 215, 99, .28);
   border-radius: 14px 18px 12px 18px;
   background: rgba(17, 17, 22, .58);
-  box-shadow: 0 12px 30px -24px rgba(20, 250, 241, .7), inset 0 1px 0 rgba(255, 255, 255, .035);
+  box-shadow: 0 0 18px -12px rgba(255, 215, 99, .7), 0 12px 30px -24px rgba(20, 250, 241, .45), inset 0 1px 0 rgba(255, 255, 255, .035);
 }
 .christmas-countdown-title {
   color: var(--brand-soft);
@@ -77,6 +72,17 @@
   box-shadow: 0 14px 36px -24px rgba(255, 215, 99, .65);
 }
 .christmas-theme .campaign-banner-icon { color: #17130a; background: #FFD763; }
+.christmas-theme .campaign-banner { position: relative; overflow: hidden; }
+.christmas-theme .campaign-banner::before,
+.christmas-theme .campaign-banner::after {
+  position: absolute;
+  color: rgba(48, 104, 66, .72);
+  font-size: 1.2rem;
+  line-height: 1;
+  pointer-events: none;
+}
+.christmas-theme .campaign-banner::before { content: "❧"; top: 7px; right: 17%; transform: rotate(-18deg); }
+.christmas-theme .campaign-banner::after { content: "❧"; bottom: 7px; right: 10%; transform: rotate(28deg) scale(.8); }
 
 .christmas-gift {
   position: fixed; right: clamp(16px, 3vw, 34px); bottom: clamp(18px, 4vw, 38px);
@@ -118,8 +124,32 @@
   to { transform: translate3d(var(--snow-drift), calc(100vh + 18px), 0); }
 }
 
+.christmas-ambient-glow {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.christmas-ambient-particle {
+  position: absolute;
+  left: var(--ambient-left);
+  top: var(--ambient-top);
+  width: var(--ambient-size);
+  height: var(--ambient-size);
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--ambient-color) 0, transparent 72%);
+  filter: blur(5px);
+  opacity: .55;
+  animation: christmas-ambient-drift 18s ease-in-out infinite alternate;
+  animation-delay: var(--ambient-delay);
+}
+@keyframes christmas-ambient-drift {
+  from { transform: translate3d(-5px, 7px, 0) scale(.9); }
+  to { transform: translate3d(7px, -9px, 0) scale(1.12); }
+}
+
 @media (max-width: 560px) {
-  .christmas-light { width: 5px; height: 5px; }
   .christmas-gift { width: 44px; height: 44px; font-size: 1.2rem; }
   .christmas-countdown {
     width: min(100%, 320px);
@@ -133,6 +163,6 @@
   .christmas-countdown-unit span { font-size: .5rem; letter-spacing: .04em; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .christmas-light, .christmas-theme .hero-section .eyebrow, .christmas-gift, .christmas-snowflake { animation: none; }
+  .christmas-theme .hero-section .eyebrow, .christmas-gift, .christmas-snowflake, .christmas-ambient-particle { animation: none; }
   .christmas-gift-message { transition: none; }
 }

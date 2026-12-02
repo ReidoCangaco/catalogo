@@ -2,25 +2,7 @@
 (() => {
   "use strict";
 
-  const LIGHT_COLORS = ["#14FAF1", "#E95656", "#48C774", "#FFD763"];
   const prefersReducedMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
-
-  function addLights() {
-    document.querySelectorAll(".christmas-theme .bunting").forEach((wave) => {
-      const lights = document.createElement("span");
-      lights.className = "christmas-lights";
-      lights.setAttribute("aria-hidden", "true");
-      for (let index = 0; index < 12; index += 1) {
-        const light = document.createElement("i");
-        light.className = "christmas-light";
-        light.style.left = `${(index / 11) * 100}%`;
-        light.style.setProperty("--christmas-light-color", LIGHT_COLORS[index % LIGHT_COLORS.length]);
-        light.style.setProperty("--christmas-light-delay", `${(index % 5) * .55}s`);
-        lights.appendChild(light);
-      }
-      wave.appendChild(lights);
-    });
-  }
 
   function addSnow() {
     const home = document.getElementById("home");
@@ -40,6 +22,30 @@
       snow.appendChild(flake);
     }
     home.appendChild(snow);
+  }
+
+  function addAmbientGlow() {
+    const home = document.getElementById("home");
+    if (!home || prefersReducedMotion) return;
+    const ambient = document.createElement("div");
+    ambient.className = "christmas-ambient-glow";
+    ambient.setAttribute("aria-hidden", "true");
+    for (let index = 0; index < 8; index += 1) {
+      const particle = document.createElement("i");
+      particle.className = "christmas-ambient-particle";
+      particle.style.setProperty("--ambient-left", `${index % 2 ? 88 - index * 3 : 5 + index * 3}%`);
+      particle.style.setProperty("--ambient-top", `${18 + (index * 17) % 68}%`);
+      particle.style.setProperty("--ambient-size", `${14 + (index % 3) * 8}px`);
+      particle.style.setProperty("--ambient-delay", `${-index * 2.4}s`);
+      const ambientColor = index % 4 === 0
+        ? "rgba(185, 39, 57, .18)"
+        : index % 4 === 1
+          ? "rgba(30, 82, 51, .2)"
+          : "rgba(255, 215, 99, .2)";
+      particle.style.setProperty("--ambient-color", ambientColor);
+      ambient.appendChild(particle);
+    }
+    home.appendChild(ambient);
   }
 
   function addGift() {
@@ -112,8 +118,8 @@
 
   function initChristmasPatch() {
     if (!document.body.classList.contains("christmas-theme")) return;
-    addLights();
     addSnow();
+    addAmbientGlow();
     addGift();
     setupChristmasCountdown();
   }
