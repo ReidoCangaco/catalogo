@@ -53,7 +53,7 @@
 
     /* ==========================================================================
        RABBEATS 50K - 50.000
-       ========================================================================== */
+       ========================================================================== 
     {
       id: "rabbeats-50k",
       name: "RABBEATS - 50.000",
@@ -72,7 +72,7 @@
       featured: true,
       image: "./img/rabbeats-50k.webp",
       description: "Ótima opção para quem busca design compacto, sabor intenso e preço em promoção.",
-    },
+    },*/
 
       /* ==========================================================================
        Dinner Lady - 50.000
@@ -120,7 +120,7 @@
 
     /* ==========================================================================
        IGNITE MIX 40.000
-       ========================================================================== */
+       ========================================================================== 
     {
       id: "ignite-mix-40k",
       name: "IGNITE MIX 40.000",
@@ -139,7 +139,7 @@
       featured: false,
       image: "./img/ignite-mix-40k.webp",
       description: "Descartável premium com sabor marcante, bateria prolongada e acabamento fosco elegante.",
-    }, 
+    }, */
 
     /* ==========================================================================
        ELFBAR 40.000 Iceking
@@ -373,7 +373,7 @@
 
     /* ==========================================================================
        DINNER LADY 20.000
-       ========================================================================== */
+       ========================================================================== 
       {
       id: "dinnerlady-20k",
       name: "DINNER LADY 20.000",
@@ -390,7 +390,7 @@
       featured: false,
       image: "./img/dinnerlady-20k.webp",
       description: "O queridinho dos vapers, com design elegante, bateria duradoura e sabores irresistíveis.",
-    },
+    },*/
 
     /* ==========================================================================
        ELFBAR 20.000 Touch
@@ -423,15 +423,13 @@
 
         "Strawberry kiwi",
         "Strawberry ice",
-        "Grape ice",
-        "Watermelon ice",
         
 
       ],
       originalPrice: 129.9,
       promoPrice: 129.9,
-      badge: "Reposição",
-      accent: "Azul",
+      badge: "Ultimas unidades",
+      accent: "Vermelho",
       featured: false,
       image: "./img/ignite-frozen-20000.webp",
       description: "O queridinho dos vapers, com design elegante, bateria duradoura e sabores irresistíveis.",
