@@ -53,7 +53,7 @@
 
     /* ==========================================================================
        RABBEATS 50K - 50.000
-       ========================================================================== 
+       ========================================================================== */
     {
       id: "rabbeats-50k",
       name: "RABBEATS - 50.000",
@@ -62,7 +62,8 @@
 
         "Watermelon ice",
         "Miami mint",
-        "Strawberry ice"
+        "Pineapple ice",
+        "Sakura grape",
         
       ],
       originalPrice: 150.0,
@@ -72,7 +73,7 @@
       featured: true,
       image: "./img/rabbeats-50k.webp",
       description: "Ótima opção para quem busca design compacto, sabor intenso e preço em promoção.",
-    },*/
+    },
 
       /* ==========================================================================
        Dinner Lady - 50.000
@@ -96,14 +97,14 @@
 
 /* ==========================================================================
        DOJO 40k VAPORESSO - 40.000
-       ========================================================================== 
+       ========================================================================== */
     {
       id: "dojo-40k-vaporesso",
       name: "DOJO 40k VAPORESSO - 40.000",
       puffs: "40.000 tragadas",
       flavors: [
-        "",
-        "",
+        "México mango",
+        "Strawberry kiwi",
         
       ],
       originalPrice: 119.9,
@@ -113,7 +114,7 @@
       featured: false,
       image: "./img/dojo-40k-vaporesso.webp",
       description: "Ótima opção para quem busca design compacto, sabor intenso e preço em promoção.",
-    },*/
+    },
 
 
 
@@ -247,13 +248,16 @@
 
     /* ==========================================================================
        LOST MARY 35.000
-       ========================================================================== 
+       ========================================================================== */
     {
       id: "lostmary-35k",
       name: "LOST MARY 35.000",
       puffs: "35.000 Puffs",
       flavors: [
         
+      "Strawberry kiwi 🍓🥝",
+      "Menthol ❄️",
+
       ],
       originalPrice: 160.0,
       promoPrice: 139.9,
@@ -262,7 +266,7 @@
       featured: false,
       image: "./img/lostmary-35k.webp",
       description: "Modelo com ampla seleção de sabores gelados e cítricos, ideal para quem troca de sabor toda hora.",
-    },*/
+    },
     
 
     /* ==========================================================================
@@ -414,7 +418,7 @@
 
       /* ==========================================================================
        IGNITE FROZEN 20.000
-       ========================================================================== */
+       ========================================================================== 
       {
       id: "ignite-frozen-20000",
       name: "IGNITE FROZEN 20.000",
@@ -433,7 +437,7 @@
       featured: false,
       image: "./img/ignite-frozen-20000.webp",
       description: "O queridinho dos vapers, com design elegante, bateria duradoura e sabores irresistíveis.",
-    },
+    },*/
 
 
     /* ==========================================================================
@@ -445,9 +449,9 @@
       puffs: "20.000 tragadas",
       flavors: [
         "Watermelon ice",
-        "Icy Mint",
+        "Menthol",
         "Grape ice",
-        "Strawberry ice",
+       
       ],
       originalPrice: 129.9,
       promoPrice: 129.9,
@@ -495,9 +499,9 @@
       flavors: [
 
       "Americano ice",
-      "Strawberry watermelon",
-      "Strawberry ice",
-      "Mango magic"
+      "Icy mint",
+      "Strawberry kiwi",
+      "Watermelon ice",
 
       ],
       originalPrice: 109.9,
@@ -557,7 +561,7 @@
 
       /* ==========================================================================
        LOST MARY 10.000
-       ========================================================================== */
+       ========================================================================== 
       {
       id: "lost-mary-10000",
       name: "LOST MARY 10.000",
@@ -574,7 +578,7 @@
       featured: false,
       image: "./img/lost-mary-10000.webp",
       description: "O queridinho dos vapers, com design elegante, bateria duradoura e sabores irresistíveis.",
-    },
+    },*/
 
 
 
