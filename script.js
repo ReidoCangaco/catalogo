@@ -61,8 +61,9 @@
       flavors: [
 
         "Watermelon ice",
+        "Strawberry kiwi ice",
+        Strawberry Ice
         "Miami mint",
-        "Pineapple ice",
         "Sakura grape",
         
       ],
@@ -97,13 +98,14 @@
 
 /* ==========================================================================
        DOJO 40k VAPORESSO - 40.000
-       ========================================================================== 
+       ========================================================================== */
     {
       id: "dojo-40k-vaporesso",
       name: "DOJO 40k VAPORESSO - 40.000",
       puffs: "40.000 tragadas",
       flavors: [
         "México mango",
+        "Grape mojo",
         "Strawberry kiwi",
         
       ],
@@ -114,7 +116,7 @@
       featured: false,
       image: "./img/dojo-40k-vaporesso.webp",
       description: "Ótima opção para quem busca design compacto, sabor intenso e preço em promoção.",
-    },*/
+    },
 
 
 
@@ -165,14 +167,14 @@
 
      /* ==========================================================================
        IGNITE Shisha 40K - 40.000
-       ========================================================================== 
+       ========================================================================== */
     {
       id: "ignite-shisha-40k",
       name: "IGNITE Shisha - 40.000",
       puffs: "40.000 tragadas",
       flavors: [
+        "Triple Mint",
         "White Grape ice",
-        "Double Apple",
         
       ],
       originalPrice: 180.0,
@@ -182,7 +184,7 @@
       featured: false,
       image: "./img/ignite-shisha-40k.webp",
       description: "O Pod Ignite Shisha 40K reúne recursos pensados para tornar a utilização mais prática e versátil. A possibilidade de alternar entre MTL, Mouth to Lung, e DTL, Direct to Lung, permite variar a experiência de vaporização de acordo com a preferência do usuário.",
-    },*/
+    },
 
     /* ==========================================================================
        The black Sheep 40.000
@@ -228,13 +230,16 @@
 
     /* ==========================================================================
        ELFBAR 40.OOO TRIOOO
-       ========================================================================== 
+       ========================================================================== */
       {
       id: "elfbar40ktrio",
       name: "ELFBAR 40.000 TRIO",
       puffs: "40.000 tragadas",
       flavors: [
         "Watermelon ice 🍉❄️",
+        "La Grape",
+        "Cool Menthol",
+
       ],
       originalPrice: 160.0,
       promoPrice: 149.9,
@@ -244,7 +249,7 @@
       image: "./img/elfbar40ktrio.webp",
       description: "O queridinho dos vapers, com design elegante, bateria duradoura e sabores irresistíveis.",
     },
-    */
+    
 
     /* ==========================================================================
        LOST MARY 35.000
@@ -448,10 +453,12 @@
       name: "Addict S200 - 20.000",
       puffs: "20.000 tragadas",
       flavors: [
-        "Watermelon ice",
         "Menthol",
-        "Grape ice",
-       
+        "Strawberry ice 🍓❄️",
+        "Strawberry kiwi 🍓🥝",
+        "Watermelon ice 🍉❄️",
+        "Peach mango watermelon 🍑🥭🍉",
+        "Strawberry banana 🍓🍌",
       ],
       originalPrice: 129.9,
       promoPrice: 129.9,
@@ -498,10 +505,11 @@
       puffs: "15.000 tragadas",
       flavors: [
 
-      "Americano ice",
-      "Icy mint",
-      "Strawberry kiwi",
+      "Strawberry ice ",
+      "Maimi Mint",
       "Watermelon ice",
+      "Strawberry watermelon",
+      
 
       ],
       originalPrice: 109.9,
