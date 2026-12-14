@@ -512,8 +512,8 @@
       
 
       ],
-      originalPrice: 109.9,
-      promoPrice: 109.9,
+      originalPrice: 119.9,
+      promoPrice: 119.9,
       badge: "",
       accent: "",
       featured: false,
