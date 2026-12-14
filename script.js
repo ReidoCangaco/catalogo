@@ -62,7 +62,7 @@
 
         "Watermelon ice",
         "Strawberry kiwi ice",
-        Strawberry Ice
+        "Strawberry Ice",
         "Miami mint",
         "Sakura grape",
         
