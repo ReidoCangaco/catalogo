@@ -173,7 +173,7 @@
       name: "IGNITE Shisha - 40.000",
       puffs: "40.000 tragadas",
       flavors: [
-        "Triple Mint",
+       
         "White Grape ice",
         
       ],
@@ -508,7 +508,6 @@
       "Strawberry ice ",
       "Maimi Mint",
       "Watermelon ice",
-      "Strawberry watermelon",
       
 
       ],
