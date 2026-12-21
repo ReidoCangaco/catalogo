@@ -60,17 +60,18 @@
       puffs: "50.000 tragadas",
       flavors: [
 
-        "Watermelon ice",
-        "Strawberry kiwi ice",
-        "Strawberry Ice",
-        "Miami mint",
-        "Sakura grape",
+        "Watermelon ice 🍉❄️",
+        "Strawberry kiwi ice 🍓🥝❄️",
+        "Strawberry Ice 🍓❄️",
+        "Miami mint 🌿❄️",
+        "Sakura grape 🍇",
+        "Icy mint 🌿❄️",
         
       ],
       originalPrice: 159.99,
       promoPrice: 159.99,
-      badge: "",
-      accent: "",
+      badge: "Retorno",
+      accent: "Laranja",
       featured: true,
       image: "./img/rabbeats-50k.webp",
       description: "Ótima opção para quem busca design compacto, sabor intenso e preço em promoção.",
@@ -78,13 +79,14 @@
 
       /* ==========================================================================
        Dinner Lady - 50.000
-       ========================================================================== 
+       ========================================================================== */
     {
       id: "dinner-lady-50k",
       name: "DINNER LADY - 50.000",
       puffs: "50.000 Puffs",
       flavors: [
-        "Strawberry Kiwi + Cherry Ice",
+        "Icy Mint + strawberry ice",
+        "Grape ice + Mint ice",
       
       ],
       originalPrice: 169.9,
@@ -94,7 +96,7 @@
       featured: false,
       image: "./img/dinner-lady-50k.webp",
       description: "Descartável premium com sabor marcante, bateria prolongada e acabamento fosco elegante.",
-    }, */
+    }, 
 
 /* ==========================================================================
        DOJO 40k VAPORESSO - 40.000
@@ -111,8 +113,8 @@
       ],
       originalPrice: 119.9,
       promoPrice: 119.9,
-      badge: "NOVIDADE",
-      accent: "Amarelo",
+      badge: "Retorno",
+      accent: "Laranja",
       featured: false,
       image: "./img/dojo-40k-vaporesso.webp",
       description: "Ótima opção para quem busca design compacto, sabor intenso e preço em promoção.",
@@ -123,15 +125,15 @@
 
     /* ==========================================================================
        IGNITE MIX 40.000
-       ========================================================================== 
+       ========================================================================== */
     {
       id: "ignite-mix-40k",
       name: "IGNITE MIX 40.000",
       puffs: "40.000 Puffs",
       flavors: [
 
+        "Menthol + Might Melon",
         "Strawberry Grape ice + Kiwi watermelon ice",
-        "Pineapple coconut",
         
       
       ],
@@ -142,7 +144,7 @@
       featured: false,
       image: "./img/ignite-mix-40k.webp",
       description: "Descartável premium com sabor marcante, bateria prolongada e acabamento fosco elegante.",
-    }, */
+    }, 
 
     /* ==========================================================================
        ELFBAR 40.000 Iceking
@@ -167,7 +169,7 @@
 
      /* ==========================================================================
        IGNITE Shisha 40K - 40.000
-       ========================================================================== */
+       ========================================================================== 
     {
       id: "ignite-shisha-40k",
       name: "IGNITE Shisha - 40.000",
@@ -184,7 +186,7 @@
       featured: false,
       image: "./img/ignite-shisha-40k.webp",
       description: "O Pod Ignite Shisha 40K reúne recursos pensados para tornar a utilização mais prática e versátil. A possibilidade de alternar entre MTL, Mouth to Lung, e DTL, Direct to Lung, permite variar a experiência de vaporização de acordo com a preferência do usuário.",
-    },
+    },*/
 
     /* ==========================================================================
        The black Sheep 40.000
@@ -237,7 +239,7 @@
       puffs: "40.000 tragadas",
       flavors: [
         "Watermelon ice 🍉❄️",
-        "La Grape",
+        
         "Cool Menthol",
 
       ],
@@ -382,15 +384,16 @@
 
     /* ==========================================================================
        DINNER LADY 20.000
-       ========================================================================== 
+       ========================================================================== */
       {
       id: "dinnerlady-20k",
       name: "DINNER LADY 20.000",
       puffs: "20.000 tragadas",
       flavors: [
 
-        "Kiwi passion fruit 🥝🍓",
-        "Icy Mint",
+        "Menthol ❄️",
+        "Strawberry ice 🍓❄️",
+        "Grape ice 🍇❄️",
       ],
       originalPrice: 130.0,
       promoPrice: 119.9,
@@ -399,7 +402,7 @@
       featured: false,
       image: "./img/dinnerlady-20k.webp",
       description: "O queridinho dos vapers, com design elegante, bateria duradoura e sabores irresistíveis.",
-    },*/
+    },
 
     /* ==========================================================================
        ELFBAR 20.000 Touch
@@ -462,8 +465,8 @@
       ],
       originalPrice: 129.9,
       promoPrice: 129.9,
-      badge: "",
-      accent: "",
+      badge: "Retorno",
+      accent: "Laranja",
       featured: false,
       image: "./img/addict-s200.webp",
       description: "O queridinho dos vapers, com design elegante, bateria duradoura e sabores irresistíveis.",
@@ -505,16 +508,17 @@
       puffs: "15.000 tragadas",
       flavors: [
 
-      "Strawberry ice ",
-      "Maimi Mint",
-      "Watermelon ice",
+      "Kiwi passion",
+      "Strawberry kiwi",
+      "Icy mint",
+      "Strawberry watermelon",
       
 
       ],
       originalPrice: 119.9,
       promoPrice: 119.9,
-      badge: "",
-      accent: "",
+      badge: "Retorno",
+      accent: "Laranja",
       featured: false,
       image: "./img/elfbar-bc-15000.webp",
       description: "O queridinho dos vapers, com design elegante, bateria duradoura e sabores irresistíveis.",
@@ -524,16 +528,16 @@
 
     /* ==========================================================================
        NIKBAR 10.000
-       ========================================================================== 
+       ========================================================================== */
       {
       id: "nikbar-10000",
       name: "NIKBAR 10.000",
       puffs: "10.000 tragadas",
       flavors: [
         
-        "Sakura Grape",
-        "Menthol",
-        "Grape Strawberry ice",
+        "Watermelon ice",
+        "Strawberry kiwi",
+        "Grape ice",
         
       ],
       originalPrice: 115.0,
@@ -543,7 +547,7 @@
       featured: false,
       image: "./img/nikbar-10000.webp",
       description: "Ótima opção para quem busca design, sabor intenso e preço em promoção.",
-    },*/
+    },
 
     /* ==========================================================================
        LOST VAPE 10.000
