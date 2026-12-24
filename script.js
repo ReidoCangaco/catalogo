@@ -239,7 +239,7 @@
       puffs: "40.000 tragadas",
       flavors: [
         "Watermelon ice 🍉❄️",
-        
+        "Sakura Grape 🍇",
         "Cool Menthol",
 
       ],
@@ -394,6 +394,8 @@
         "Menthol ❄️",
         "Strawberry ice 🍓❄️",
         "Grape ice 🍇❄️",
+        "Watermelon ice 🍉❄️",
+        "Peach mango watermelon 🍑🥭🍉",
       ],
       originalPrice: 130.0,
       promoPrice: 119.99,
@@ -462,6 +464,8 @@
         "Watermelon ice 🍉❄️",
         "Peach mango watermelon 🍑🥭🍉",
         "Strawberry banana 🍓🍌",
+        "Double mango 🥭🥭",
+
       ],
       originalPrice: 129.99,
       promoPrice: 129.99,
@@ -535,9 +539,10 @@
       puffs: "10.000 tragadas",
       flavors: [
         
-        "Watermelon ice",
-        "Strawberry kiwi",
-        "Grape ice",
+        "Watermelon ice 🍉❄️",
+        "Strawberry kiwi 🍓🥝",
+        "Grape ice 🍇❄️",
+        "Menthol 🧊",
         
       ],
       originalPrice: 115.0,
