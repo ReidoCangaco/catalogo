@@ -49,6 +49,26 @@
       description: "Ótima opção para quem busca design compacto, sabor intenso e preço em promoção.",
     },*/
 
+    /* ==========================================================================
+       Dinner Lady - 50.000
+    ========================================================================== */
+    {
+      id: "dinner-lady-50k",
+      name: "DINNER LADY - 50.000",
+      puffs: "50.000 Puffs",
+      flavors: [
+        "Icy Mint + strawberry ice",
+        "Grape ice + Mint ice",
+      
+      ],
+      originalPrice: 169.99,
+      promoPrice: 169.99,
+      badge: "Mais Vendido",
+      accent: "Verde",
+      featured: false,
+      image: "./img/dinner-lady-50k.webp",
+      description: "Descartável premium com sabor marcante, bateria prolongada e acabamento fosco elegante.",
+    },
 
 
     /* ==========================================================================
@@ -77,26 +97,7 @@
       description: "Ótima opção para quem busca design compacto, sabor intenso e preço em promoção.",
     },
 
-      /* ==========================================================================
-       Dinner Lady - 50.000
-       ========================================================================== */
-    {
-      id: "dinner-lady-50k",
-      name: "DINNER LADY - 50.000",
-      puffs: "50.000 Puffs",
-      flavors: [
-        "Icy Mint + strawberry ice",
-        "Grape ice + Mint ice",
-      
-      ],
-      originalPrice: 169.99,
-      promoPrice: 169.99,
-      badge: "Mais Vendido",
-      accent: "Verde",
-      featured: false,
-      image: "./img/dinner-lady-50k.webp",
-      description: "Descartável premium com sabor marcante, bateria prolongada e acabamento fosco elegante.",
-    }, 
+ 
 
 /* ==========================================================================
        DOJO 40k VAPORESSO - 40.000
