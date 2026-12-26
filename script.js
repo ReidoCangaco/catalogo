@@ -92,7 +92,7 @@
       promoPrice: 159.99,
       badge: "",
       accent: "",
-      featured: true,
+      featured: false,
       image: "./img/rabbeats-50k.webp",
       description: "Ótima opção para quem busca design compacto, sabor intenso e preço em promoção.",
     },
@@ -942,18 +942,17 @@
 
     list = list.sort((a, b) => {
       const featuredPriority = Number(isFeatured(b)) - Number(isFeatured(a));
-      if (featuredPriority !== 0) return featuredPriority;
 
       switch (sortBy) {
         case "menor-preco":
-          return getProductPrice(a).currentPrice - getProductPrice(b).currentPrice;
+          return getProductPrice(a).currentPrice - getProductPrice(b).currentPrice || featuredPriority;
         case "maior-preco":
-          return getProductPrice(b).currentPrice - getProductPrice(a).currentPrice;
+          return getProductPrice(b).currentPrice - getProductPrice(a).currentPrice || featuredPriority;
         case "mais-opcoes":
-          return b.optionsCount - a.optionsCount;
+          return b.optionsCount - a.optionsCount || featuredPriority;
         case "relevancia":
         default:
-          return 0;
+          return featuredPriority;
       }
     });
 
