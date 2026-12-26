@@ -100,7 +100,7 @@
 
 /* ==========================================================================
        DOJO 40k VAPORESSO - 40.000
-       ========================================================================== */
+       ========================================================================== 
     {
       id: "dojo-40k-vaporesso",
       name: "DOJO 40k VAPORESSO - 40.000",
@@ -118,7 +118,7 @@
       featured: false,
       image: "./img/dojo-40k-vaporesso.webp",
       description: "Ótima opção para quem busca design compacto, sabor intenso e preço em promoção.",
-    },
+    },*/
 
 
 
@@ -384,7 +384,7 @@
 
     /* ==========================================================================
        DINNER LADY 20.000
-       ========================================================================== */
+       ========================================================================== 
       {
       id: "dinnerlady-20k",
       name: "DINNER LADY 20.000",
@@ -404,7 +404,7 @@
       featured: false,
       image: "./img/dinnerlady-20k.webp",
       description: "O queridinho dos vapers, com design elegante, bateria duradoura e sabores irresistíveis.",
-    },
+    },*/
 
     /* ==========================================================================
        ELFBAR 20.000 Touch
@@ -514,7 +514,6 @@
 
       "Kiwi passion",
       "Strawberry kiwi",
-      "Icy mint",
       "Strawberry watermelon",
       
 
