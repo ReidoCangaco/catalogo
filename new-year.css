@@ -1,0 +1,68 @@
+/* JRS PUFFS — campanha de Ano-Novo 2027 */
+.new-year-theme .site-header + .bunting {
+  display: block; height: 76px; opacity: .9; background-image: url("new-year-fireworks.svg");
+  background-repeat: no-repeat; background-size: 100% 100%; animation: none;
+}
+.new-year-theme .hero-section + .bunting {
+  display: block; height: 88px; opacity: .82; background-image: url("new-year-fireworks-bottom.svg");
+  background-repeat: no-repeat; background-size: 100% 100%; animation: none;
+}
+.new-year-theme .hero-section + .bunting::after { display: none; }
+.new-year-theme .hero-section .eyebrow {
+  border-color: rgba(255, 215, 99, .35);
+  box-shadow: 0 0 18px rgba(255, 215, 99, .12), inset 0 0 0 1px rgba(20, 250, 241, .12);
+  animation: new-year-badge-in .8s var(--ease) both;
+}
+@keyframes new-year-badge-in {
+  from { opacity: 0; transform: translateY(-8px) scale(.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.new-year-countdown {
+  width: min(100%, 390px); margin: 18px 0 0; padding: 12px 14px 13px;
+  border: 1px solid rgba(255, 215, 99, .28); border-radius: 14px 18px 12px 18px;
+  background: rgba(17, 17, 22, .58);
+  box-shadow: 0 0 18px -12px rgba(255, 215, 99, .7), 0 12px 30px -24px rgba(20, 250, 241, .45), inset 0 1px 0 rgba(255, 255, 255, .035);
+}
+.new-year-countdown-title {
+  color: var(--brand-soft); font-family: var(--font-mono); font-size: .65rem;
+  font-weight: 700; letter-spacing: .1em; text-align: center;
+}
+.new-year-countdown-values { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 9px; }
+.new-year-countdown-unit { display: grid; gap: 3px; text-align: center; }
+.new-year-countdown-unit strong {
+  color: var(--white); font-family: var(--font-mono); font-size: clamp(1rem, 2.8vw, 1.35rem);
+  line-height: 1; text-shadow: 0 0 12px rgba(20, 250, 241, .22);
+}
+.new-year-countdown-unit span { color: var(--text-faint); font-size: .56rem; font-weight: 700; letter-spacing: .08em; }
+.new-year-countdown.is-finished { border-color: rgba(255, 215, 99, .3); }
+.new-year-countdown-message { color: var(--text-muted); font-size: .82rem; line-height: 1.45; text-align: center; }
+.new-year-countdown-message strong { display: block; color: var(--white); font-family: var(--font-display); font-size: 1rem; margin-bottom: 3px; }
+.new-year-theme .campaign-banner {
+  border-color: rgba(255, 215, 99, .32);
+  background: linear-gradient(100deg, rgba(255, 215, 99, .09), rgba(20, 250, 241, .07));
+  box-shadow: 0 14px 36px -24px rgba(255, 215, 99, .5);
+}
+.new-year-theme .campaign-banner-icon { color: #17130a; background: #FFD763; }
+.new-year-theme .campaign-banner { position: relative; overflow: hidden; }
+.new-year-theme .campaign-banner::after {
+  content: "✦"; position: absolute; top: 9px; right: 18px; color: rgba(255, 215, 99, .55);
+  font-size: 1.25rem; pointer-events: none;
+}
+.new-year-sparkle {
+  position: absolute; z-index: 0; left: var(--sparkle-left); top: var(--sparkle-top);
+  color: rgba(255, 215, 99, .55); font-size: var(--sparkle-size); pointer-events: none;
+  animation: new-year-twinkle var(--sparkle-duration) ease-in-out infinite alternate;
+  animation-delay: var(--sparkle-delay);
+}
+@keyframes new-year-twinkle { from { opacity: .16; transform: scale(.65) rotate(0); } to { opacity: .8; transform: scale(1) rotate(35deg); } }
+@media (max-width: 560px) {
+  .new-year-countdown { width: min(100%, 320px); margin: 12px auto 0; padding: 8px 8px 9px; }
+  .new-year-countdown-title { font-size: .58rem; letter-spacing: .07em; }
+  .new-year-countdown-values { gap: 3px; margin-top: 6px; }
+  .new-year-countdown-unit { gap: 2px; }
+  .new-year-countdown-unit strong { font-size: 1rem; }
+  .new-year-countdown-unit span { font-size: .5rem; letter-spacing: .04em; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .new-year-theme .hero-section .eyebrow, .new-year-sparkle { animation: none; }
+}
