@@ -385,18 +385,17 @@
 
     /* ==========================================================================
        DINNER LADY 20.000
-       ========================================================================== 
+       ========================================================================== */
       {
       id: "dinnerlady-20k",
       name: "DINNER LADY 20.000",
       puffs: "20.000 tragadas",
       flavors: [
 
-        "Menthol ❄️",
+        "Pineaple ice",
         "Strawberry ice 🍓❄️",
-        "Grape ice 🍇❄️",
         "Watermelon ice 🍉❄️",
-        "Peach mango watermelon 🍑🥭🍉",
+        "Mango ice",
       ],
       originalPrice: 130.0,
       promoPrice: 119.99,
@@ -405,7 +404,7 @@
       featured: false,
       image: "./img/dinnerlady-20k.webp",
       description: "O queridinho dos vapers, com design elegante, bateria duradoura e sabores irresistíveis.",
-    },*/
+    },
 
     /* ==========================================================================
        ELFBAR 20.000 Touch
@@ -514,6 +513,7 @@
       flavors: [
 
       "Kiwi passion",
+      "Miami mint 🌿❄️",
       "Strawberry kiwi",
       "Strawberry watermelon",
       
@@ -540,7 +540,9 @@
       flavors: [
         
         "Grape ice 🍇❄️",
-        
+        "Strawberry kiwi",
+        "Menthol",
+        "Watermelon Mint",
         
       ],
       originalPrice: 115.0,
@@ -575,14 +577,15 @@
 
       /* ==========================================================================
        LOST MARY 10.000
-       ========================================================================== 
+       ========================================================================== */
       {
       id: "lost-mary-10000",
       name: "LOST MARY 10.000",
       puffs: "10.000 tragadas",
       flavors: [
-        "Triple mango",
-        "Mango orange Pineapple"
+        "Grape ice",
+        "Watermelon ice",
+        "Miami Mint",
         
       ],
       originalPrice: 94.9,
@@ -592,7 +595,7 @@
       featured: false,
       image: "./img/lost-mary-10000.webp",
       description: "O queridinho dos vapers, com design elegante, bateria duradoura e sabores irresistíveis.",
-    },*/
+    },
 
 
 
@@ -639,14 +642,15 @@
 
     /* ==========================================================================
        IGNITE V55 - 5.500
-       ========================================================================== 
+       ========================================================================== */
     {
       id: "ignite-v55",
       name: "IGNITE V55 - 5.500",
       puffs: "5.500 tragadas",
       flavors: [
-        "Melon mix",
-        "Miami Mint",
+        "Strawberry kiwi 🍓🥝",
+        "Menthol",
+        "Grape ice",
 
       ],
       originalPrice: 99.9,
@@ -656,7 +660,7 @@
       featured: false,
       image: "./img/ignite-v55.webp",
       description: "Ótima opção para quem busca design compacto, sabor intenso e preço em promoção.",
-    },*/
+    },
     
 
     
