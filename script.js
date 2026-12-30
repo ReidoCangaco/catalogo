@@ -126,7 +126,7 @@
 
     /* ==========================================================================
        IGNITE MIX 40.000
-       ========================================================================== */
+       ========================================================================== 
     {
       id: "ignite-mix-40k",
       name: "IGNITE MIX 40.000",
@@ -145,7 +145,7 @@
       featured: false,
       image: "./img/ignite-mix-40k.webp",
       description: "Descartável premium com sabor marcante, bateria prolongada e acabamento fosco elegante.",
-    }, 
+    }, */
 
     /* ==========================================================================
        ELFBAR 40.000 Iceking
@@ -239,8 +239,7 @@
       name: "ELFBAR 40.000 TRIO",
       puffs: "40.000 tragadas",
       flavors: [
-        "Watermelon ice 🍉❄️",
-        "Sakura Grape 🍇",
+        
         "Cool Menthol",
 
       ],
@@ -449,6 +448,28 @@
       description: "O queridinho dos vapers, com design elegante, bateria duradoura e sabores irresistíveis.",
     },*/
 
+    /* ==========================================================================
+       LOST MARY 20.000
+       ========================================================================== */
+      {
+      id: "lost-mary-20000",
+      name: "LOST MARY 20.000",
+      puffs: "20.000 tragadas",
+      flavors: [
+        "Grape ice",
+        "Watermelon ice",
+        "Miami Mint",
+        
+      ],
+      originalPrice: 119.99,
+      promoPrice: 119.99,
+      badge: "",
+      accent: "",
+      featured: false,
+      image: "./img/lost-mary-20000.webp",
+      description: "O queridinho dos vapers, com design elegante, bateria duradoura e sabores irresistíveis.",
+    },
+
 
     /* ==========================================================================
        Addict S200 - 20.000
@@ -577,15 +598,13 @@
 
       /* ==========================================================================
        LOST MARY 10.000
-       ========================================================================== */
+       ========================================================================== 
       {
       id: "lost-mary-10000",
       name: "LOST MARY 10.000",
       puffs: "10.000 tragadas",
       flavors: [
-        "Grape ice",
-        "Watermelon ice",
-        "Miami Mint",
+        "",
         
       ],
       originalPrice: 94.9,
@@ -595,7 +614,7 @@
       featured: false,
       image: "./img/lost-mary-10000.webp",
       description: "O queridinho dos vapers, com design elegante, bateria duradoura e sabores irresistíveis.",
-    },
+    },*/
 
 
 
