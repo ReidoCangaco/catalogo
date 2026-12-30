@@ -672,8 +672,8 @@
         "Grape ice",
 
       ],
-      originalPrice: 99.9,
-      promoPrice: 99.9,
+      originalPrice: 99.99,
+      promoPrice: 99.99,
       badge: "",
       accent: "",
       featured: false,
